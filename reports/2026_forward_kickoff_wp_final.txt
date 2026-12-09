@@ -1,0 +1,40 @@
+
+=== STEP 66: FROZEN 2026 W6-18 FORWARD VALIDATION ===
+Only 2025 donors; no adaptation to 2026 W1-5 or later outcomes.
+No production/model changes; no data written.
+Frozen WP model and feature spec: verified exact Git blob hashes.
+2026 W6-18 completed, eligible Q4 kicks: 208 from 103 games.
+Frozen 2025 donor sample: 488 ordinary Q4 kicks; touchbacks=31.97%.
+Loading fourth-down decision engine...
+
+FAKE ACTION DEVELOPMENT SUPPORT
+FAKE_PUNT_RUN    n=136  yardline_100=54.0 to 79.5  ydstogo=1.0 to 8.5
+FAKE_PUNT_PASS   n=104  yardline_100=43.0 to 74.0  ydstogo=2.0 to 10.0
+FAKE_FG_RUN      n= 10  yardline_100=5.8 to 32.3  ydstogo=1.0 to 5.5
+FAKE_FG_PASS     n= 24  yardline_100=8.0 to 35.2  ydstogo=2.0 to 12.0
+All models and transition pools loaded.
+
+FORWARD 2026 ALL: n=208, games=103
+  Actual home wins: 43.75%
+  Predicted home WP: engine=53.42%, native=47.67%, continuation=47.45%, oracle first snap=47.42%
+  Brier: engine=0.15014, native=0.13052, continuation=0.13263, oracle snap=0.13284
+  Continuation improvement vs engine: +0.01751, 95% game-bootstrap [-0.00269, +0.03752]
+  Continuation improvement vs native: -0.00211, 95% game-bootstrap [-0.00466, +0.00048]
+
+FORWARD 2026 KICKER HOME: n=106, games=75
+  Actual home wins: 59.43%
+  Predicted home WP: engine=73.87%, native=63.35%, continuation=62.33%, oracle first snap=62.57%
+  Brier: engine=0.17992, native=0.14577, continuation=0.14944, oracle snap=0.14910
+  Continuation improvement vs engine: +0.03048, 95% game-bootstrap [-0.00929, +0.06856]
+  Continuation improvement vs native: -0.00367, 95% game-bootstrap [-0.00861, +0.00113]
+
+FORWARD 2026 KICKER AWAY: n=102, games=72
+  Actual home wins: 27.45%
+  Predicted home WP: engine=32.17%, native=31.38%, continuation=31.98%, oracle first snap=31.68%
+  Brier: engine=0.11919, native=0.11467, continuation=0.11515, oracle snap=0.11595
+  Continuation improvement vs engine: +0.00403, 95% game-bootstrap [-0.00209, +0.01087]
+  Continuation improvement vs native: -0.00048, 95% game-bootstrap [-0.00321, +0.00229]
+
+PREDECLARED RESEARCH DECISION:  RESEARCH GATE FAIL/INCONCLUSIVE: insufficient consistent evidence to replace kickoff WP forecasts.
+DO NOT deploy. This only evaluates ordinary kickoffs, not special teams events, FG/GO counterfactuals or decision utility.
+evaluation_commit=95ca46d5c1ddee8e3fcd8e0e5cddc5d273d55d3e
