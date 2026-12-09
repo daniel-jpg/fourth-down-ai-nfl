@@ -1,0 +1,141 @@
+{
+  "report_name": "PRECOMMITTED_2026_NATIVE_INPUT_CHALLENGER_ONCE",
+  "evaluation_year": 2026,
+  "first_week": 6,
+  "last_week": 18,
+  "eligible_only_after_original_step66_one_time_report": true,
+  "minimum_original_gate_completed_games": 100,
+  "cohort": "Same Step 66 ordinary, matched Q4 own-35 kickoffs >40s",
+  "nonordinary_scoring_returns_included": false,
+  "scored_once_after_original_gate": true,
+  "retrained_wp_or_candidate_parameters": false,
+  "2025_historical_data_already_inspected": true,
+  "whole_game_bootstrap_draws": 2000,
+  "bootstrap_seed": 83,
+  "site_minimum_games": 20,
+  "pinned_sources_git_blobs": {
+    "src/66_forward_2026_continuation_wp.py": "c77bce490c69d96d52fb91068d9852920cb4790d",
+    "src/61_audit_observed_kickoff_wp.py": "98fb57981b4504007eee1bbf52339b5dc968e200",
+    "src/kickoff_q4_native_features_candidate.py": "03bca375f042b24fb51099050cc7b3fd9ef796a7"
+  },
+  "pinned_wp_model_git_blob": {
+    "models/win_probability_model.joblib": "4cdafd1687594ff624560ad140725d9c32d72a17",
+    "data/win_probability_spec.json": "857ef77f7ca0a041502ed28811fdcbf48a5d6e95"
+  },
+  "metrics": {
+    "sample_kickoffs": 208,
+    "sample_games": 103,
+    "paired_results": {
+      "overall": {
+        "label": "overall",
+        "kickoffs": 208,
+        "games": 103,
+        "status": "DESCRIPTIVE",
+        "actual_home_win_share": 0.4375,
+        "synthetic_mean_wp": 0.5342100232209661,
+        "native_mean_wp": 0.4767394166044614,
+        "synthetic_brier": 0.1501364505367081,
+        "native_brier": 0.13051877487968552,
+        "native_brier_gain_positive_better": 0.019617675657022573,
+        "synthetic_logloss": 0.4801444428935229,
+        "native_logloss": 0.40473759219726346,
+        "native_logloss_gain_positive_better": 0.07540685069625946,
+        "native_mean_abs_change_pp": 6.463311359894798,
+        "gain_ci95_game_cluster": [
+          0.001373246381716848,
+          0.03862288814399205
+        ]
+      },
+      "kicker_home": {
+        "label": "kicker_home",
+        "kickoffs": 106,
+        "games": 75,
+        "status": "DESCRIPTIVE",
+        "actual_home_win_share": 0.5943396226415094,
+        "synthetic_mean_wp": 0.7386794971667041,
+        "native_mean_wp": 0.6335399406357309,
+        "synthetic_brier": 0.17991934795269593,
+        "native_brier": 0.14576879902335604,
+        "native_brier_gain_positive_better": 0.03415054892933987,
+        "synthetic_logloss": 0.5877777617693141,
+        "native_logloss": 0.45850338292128395,
+        "native_logloss_gain_positive_better": 0.1292743788480301,
+        "native_mean_abs_change_pp": 10.513955653097321,
+        "gain_ci95_game_cluster": [
+          -0.00170213972674805,
+          0.07278315031430997
+        ]
+      },
+      "kicker_away": {
+        "label": "kicker_away",
+        "kickoffs": 102,
+        "games": 72,
+        "status": "DESCRIPTIVE",
+        "actual_home_win_share": 0.27450980392156865,
+        "synthetic_mean_wp": 0.321722138532258,
+        "native_mean_wp": 0.31378985241510277,
+        "synthetic_brier": 0.11918559635930898,
+        "native_brier": 0.11467071057351812,
+        "native_brier_gain_positive_better": 0.004514885785790876,
+        "synthetic_logloss": 0.3682902095520146,
+        "native_logloss": 0.3488633390919089,
+        "native_logloss_gain_positive_better": 0.01942687046010566,
+        "native_mean_abs_change_pp": 2.2538182708804135,
+        "gain_ci95_game_cluster": [
+          -0.0028804117846059772,
+          0.01366495301483655
+        ]
+      },
+      "last_five_gt40": {
+        "label": "last_five_gt40",
+        "kickoffs": 74,
+        "games": 60,
+        "status": "DESCRIPTIVE",
+        "actual_home_win_share": 0.4594594594594595,
+        "synthetic_mean_wp": 0.5883081967126857,
+        "native_mean_wp": 0.5099135941443333,
+        "synthetic_brier": 0.14485654716423796,
+        "native_brier": 0.11259506190842078,
+        "native_brier_gain_positive_better": 0.03226148525581719,
+        "synthetic_logloss": 0.46619286194347054,
+        "native_logloss": 0.356056339036659,
+        "native_logloss_gain_positive_better": 0.11013652290681153,
+        "native_mean_abs_change_pp": 8.256193896163467,
+        "gain_ci95_game_cluster": [
+          -0.0031568723312699757,
+          0.06763318420716138
+        ]
+      },
+      "q4_5_to_15_minutes": {
+        "label": "q4_5_to_15_minutes",
+        "kickoffs": 134,
+        "games": 90,
+        "status": "DESCRIPTIVE",
+        "actual_home_win_share": 0.4253731343283582,
+        "synthetic_mean_wp": 0.504334912486733,
+        "native_mean_wp": 0.4584193484108006,
+        "synthetic_brier": 0.15305221807075875,
+        "native_brier": 0.14041694472948849,
+        "native_brier_gain_positive_better": 0.012635273341270327,
+        "synthetic_logloss": 0.48784904729877576,
+        "native_logloss": 0.4316212693158062,
+        "native_logloss_gain_positive_better": 0.05622777798296957,
+        "native_mean_abs_change_pp": 5.473212048821054,
+        "gain_ci95_game_cluster": [
+          -0.0018746589096226072,
+          0.02830420746527005
+        ]
+      }
+    },
+    "research_screen": {
+      "overall_lower_bootstrap_bound_gt_zero": true,
+      "kicker_home_and_away_each_at_least_20_games": true,
+      "both_site_point_brier_gains_nonnegative": true,
+      "preliminary_reliability_support": true,
+      "promotion_to_production_authorized": false,
+      "decision": "PRELIMINARY SUPPORT ONLY \u2014 NO PRODUCTION PROMOTION"
+    }
+  },
+  "limitations": "Observational ordinary Q4 kickoffs selected by actual first-snap availability; cannot certify special kickoffs, full made-FG action WP, causal GO-vs-FG choice, or team-specific calibration. CI is sampling uncertainty only, not model-selection uncertainty.",
+  "production_action": "KEEP FROZEN \u2014 NO AUTOMATIC PROMOTION"
+}
